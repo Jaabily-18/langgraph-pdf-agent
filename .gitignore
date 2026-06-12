@@ -1,0 +1,5 @@
+constants.py
+library.db
+uploads/
+__pycache__/
+.env
